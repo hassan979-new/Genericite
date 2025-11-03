@@ -1,5 +1,5 @@
 
-# 🧮 Gestion des Exceptions
+# 🧮 Généricité
 
 ## 📘 Description
 
@@ -103,10 +103,9 @@ Méthodes :
 
 
 ###  Triplet homogène :
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/de8859aa-1e20-4262-97d5-91ececebbebf" />
 ###  Triplet hétérogène : 
-
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/276290c0-9c59-4cd3-858a-124b13cdc4c2" />
 ## 💡 Concepts Practiced
 
 - EGénéricité homogène (Triplet<T>) et hétérogène (TripletH<A,B,C>)
